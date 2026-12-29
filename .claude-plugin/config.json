@@ -128,6 +128,12 @@
       "path": "skills/resume-section-builder/SKILL.md",
       "description": "Build targeted resume sections",
       "triggers": ["resume sections", "skills section", "summary section", "experience section"]
+    },
+    {
+      "name": "application-tracker",
+      "path": "skills/application-tracker/SKILL.md",
+      "description": "Log and follow up on job applications",
+      "triggers": ["track applications", "log application", "already applied", "follow up", "application status"]
     }
   ],
   "categories": [
@@ -137,7 +143,7 @@
     },
     {
       "name": "Job Search Strategy",
-      "skills": ["job-description-analyzer", "resume-tailor", "resume-version-manager", "offer-comparison-analyzer"]
+      "skills": ["job-description-analyzer", "resume-tailor", "resume-version-manager", "offer-comparison-analyzer", "application-tracker"]
     },
     {
       "name": "Supporting Documents",
