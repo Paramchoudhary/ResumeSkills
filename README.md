@@ -30,6 +30,7 @@ Skills are markdown files that give AI agents specialized knowledge and workflow
 | [resume-version-manager](/skills/resume-version-manager) | Track different resume versions, maintain master resume, manage tailored versions |
 | [creative-portfolio-resume](/skills/creative-portfolio-resume) | Balance visual design with ATS compatibility for creative roles |
 | [resume-section-builder](/skills/resume-section-builder) | Create targeted sections optimized for different experience levels and roles |
+| [application-tracker](/skills/application-tracker) | Log applications in a local CSV file, catch duplicates, find follow-ups, review the search |
 
 ## Installation
 
@@ -119,6 +120,7 @@ Once installed, just ask your AI assistant to help with resume tasks:
 - `job-description-analyzer` - Match analysis and strategy
 - `resume-tailor` - Customize for specific jobs
 - `resume-version-manager` - Track multiple versions
+- `application-tracker` - Record applications and follow-ups
 - `offer-comparison-analyzer` - Compare job offers
 
 ### Supporting Documents
