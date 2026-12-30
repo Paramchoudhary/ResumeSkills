@@ -230,7 +230,7 @@ Explain your motivation:
 
 ## Output Format
 
-When generating a cover letter, provide:
+Unless the user asks for a different format, return all four sections below. The response continues after the letter with two alternative openings and three interview talking points.
 
 ```markdown
 # COVER LETTER FOR [POSITION] AT [COMPANY]
@@ -272,6 +272,7 @@ Before delivering any cover letter:
 5. ✅ Addresses any obvious gaps (if applicable)
 6. ✅ Has confident but not arrogant tone
 7. ✅ Ends with clear call to action
-8. ✅ Is 250-400 words (3-4 paragraphs)
+8. ✅ Count the letter body only (exclude the greeting, sign-off, analysis and supporting sections). If it falls outside 250-400 words or 3-4 paragraphs, revise and recount before sending.
 9. ✅ Contains no typos or grammatical errors
 10. ✅ Would make you want to interview this person
+11. ✅ For the default format, check that both Alternative Openings take different angles and all three Key Talking Points for Interview refer to claims in the letter.
