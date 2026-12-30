@@ -1,6 +1,6 @@
 ---
 name: job-description-analyzer
-description: Analyze job postings, calculate match scores, identify gaps, and create application strategy
+description: Analyze job postings and match scores, or compare a resume with a target role to plan which skills to develop next.
 ---
 
 # Job Description Analyzer
@@ -41,6 +41,18 @@ Better approach:
 - Target 70-90% match jobs
 - Customize deeply for each
 - Higher response rate, less burnout
+
+## Career goal without a posting
+
+When someone asks what to develop for a target role, use their resume and the role title. Ask for either if missing. Clarify seniority or specialty only when it would change the advice.
+
+1. Suggest three core tasks for that role. Label them as assumptions until the user supplies job descriptions.
+2. Pair each task with evidence from the resume. Separate transferable experience, experience the resume leaves unclear, and skills the user confirms they need to learn.
+3. Prioritize one or two next steps by how often the role uses the skill and how much evidence the candidate already has. For unclear experience, ask a specific question before suggesting training. For a learning need, give a practice task, a deliverable, and a way to check it.
+
+Stop after the plan. Save match scores and apply decisions for a specific posting.
+
+**Example** — A support analyst who produces weekly spreadsheet reports wants a junior data analyst role. Start with the reporting experience. Ask whether they have joined ticket and customer data in SQL. If they have, help them document how they checked the totals. If SQL is new, suggest joining two public tables and submitting a query plus a short chart. Verify that each ticket appears once and that totals agree with the source report.
 
 ## Analysis Process
 
